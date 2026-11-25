@@ -10,3 +10,5 @@ See also
 # Rather technical
 1. Offline support -> web-worker which downloads and caches everything
 2. In-app release notes
+3. Track changes to enable a CTRL+Z behaviour
+4. Track if there have been changes since last import/export and warn the user on exit that they should export
